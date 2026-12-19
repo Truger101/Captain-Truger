@@ -1,61 +1,116 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Your Name | Portfolio</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0d12">
+  <meta name="description" content="Captain-Truger — personal developer portfolio showcasing web development, Laravel, PHP, and practical software projects.">
+  <title>Captain-Truger | Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <div class="page-glow glow-one"></div><div class="page-glow glow-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Captain-Truger home"><span class="brand-mark">CT</span><span>CAPTAIN<span class="accent">TRUGER</span></span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact" class="nav-cta">Let's connect <span>↗</span></a>
+    </nav>
+  </header>
 
-  <!-- 1. NAVIGATION -->
-  <nav>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
-  </nav>
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> DEVELOPER PORTFOLIO <span class="eyebrow-line"></span></div>
+        <p class="intro">Hello, I'm</p>
+        <h1>Trevor <span class="gradient-text">Ngugi.</span></h1>
+        <h2>I build practical <span class="typed-word">web solutions.</span></h2>
+        <p class="hero-description">A technology enthusiast focused on web development, problem-solving, and building useful digital tools. I enjoy turning ideas into clean, functional experiences.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">Explore my work <span>↘</span></a>
+          <a class="button secondary" href="https://github.com/truger101" target="_blank" rel="noreferrer">View GitHub <span>↗</span></a>
+        </div>
+        <div class="hero-meta"><span>BASED IN KENYA</span><span class="meta-separator">/</span><span>OPEN TO LEARNING & COLLABORATION</span></div>
+      </div>
+      <div class="hero-visual" aria-label="Developer workspace illustration">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="code-window">
+          <div class="window-top"><div class="window-dots"><i></i><i></i><i></i></div><span>developer.js</span><span class="window-more">•••</span></div>
+          <div class="code-content">
+            <div><span class="line-no">01</span><span class="code-purple">const</span> developer = {</div>
+            <div><span class="line-no">02</span>&nbsp;&nbsp;name: <span class="code-green">'Trevor Ngugi'</span>,</div>
+            <div><span class="line-no">03</span>&nbsp;&nbsp;focus: <span class="code-green">'Web development'</span>,</div>
+            <div><span class="line-no">04</span>&nbsp;&nbsp;stack: [</div>
+            <div><span class="line-no">05</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-yellow">'PHP'</span>, <span class="code-yellow">'Laravel'</span>,</div>
+            <div><span class="line-no">06</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-yellow">'JavaScript'</span>, <span class="code-yellow">'MySQL'</span></div>
+            <div><span class="line-no">07</span>&nbsp;&nbsp;],</div>
+            <div><span class="line-no">08</span>&nbsp;&nbsp;mindset: <span class="code-green">'Keep building'</span></div>
+            <div><span class="line-no">09</span>};<span class="cursor"></span></div>
+          </div>
+          <div class="window-footer"><span><b class="tiny-green"></b> Ready to build</span><span>UTF-8&nbsp; · &nbsp;JavaScript</span></div>
+        </div>
+        <div class="floating-tag tag-top"><span>⌘</span> BUILD • LEARN • IMPROVE</div>
+        <div class="floating-tag tag-bottom"><span class="tag-icon">✦</span> Turning ideas into code</div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
 
-  <!-- 2. HERO (intro) -->
-  <section id="hero">
-    <h1>Hi, I'm Your Name 👋</h1>
-    <p>Freelance Web Developer | HTML • CSS • Python • PHP • Laravel</p>
-  </section>
+    <section class="section about-section" id="about">
+      <div class="section-label">01 / ABOUT</div>
+      <div class="section-heading"><p class="kicker">A LITTLE ABOUT ME</p><h2>Curious mind.<br><span class="muted-heading">Builder's mindset.</span></h2></div>
+      <div class="about-grid">
+        <div class="about-text"><p>I'm Trevor Ngugi, a Kenya-based technology enthusiast developing my skills in software and web development. I enjoy learning how systems work, solving practical problems, and creating digital products that make everyday tasks easier.</p><p>My current interests include backend development with PHP and Laravel, database-driven applications, and building a stronger foundation across the software development process.</p><p class="small-note">I believe good developers stay curious, keep practising, and improve through real projects.</p></div>
+        <div class="about-facts">
+          <div class="fact"><span class="fact-number">01</span><div><b>Practical learning</b><p>Learning by building and improving real applications.</p></div></div>
+          <div class="fact"><span class="fact-number">02</span><div><b>Problem-solving</b><p>Breaking down requirements into manageable solutions.</p></div></div>
+          <div class="fact"><span class="fact-number">03</span><div><b>Customer-focused</b><p>Experience supporting customers and helping them complete transactions.</p></div></div>
+        </div>
+      </div>
+    </section>
 
-  <!-- 3. ABOUT -->
-  <section id="about">
-    <h2>About Me</h2>
-    <p>I'm a 17-year-old developer from Nairobi, Kenya,
-       passionate about building websites and solving problems with code.</p>
-  </section>
+    <section class="section skills-section" id="skills">
+      <div class="section-label">02 / TOOLKIT</div>
+      <div class="section-heading"><p class="kicker">TECHNOLOGIES & TOOLS</p><h2>Tools I work <span class="muted-heading">with.</span></h2></div>
+      <p class="section-intro">My current toolkit reflects the technologies I have practised and used. I'm continuously expanding it through hands-on work.</p>
+      <div class="skills-grid">
+        <article class="skill-card"><span class="skill-symbol">&lt;/&gt;</span><h3>Web development</h3><p>HTML · CSS · JavaScript</p><div class="skill-track"><i style="width:72%"></i></div></article>
+        <article class="skill-card"><span class="skill-symbol">PHP</span><h3>Backend development</h3><p>PHP · Laravel</p><div class="skill-track"><i style="width:66%"></i></div></article>
+        <article class="skill-card"><span class="skill-symbol">▤</span><h3>Databases</h3><p>MySQL · Relational data</p><div class="skill-track"><i style="width:62%"></i></div></article>
+        <article class="skill-card"><span class="skill-symbol">⌘</span><h3>Development tools</h3><p>VS Code · Git basics</p><div class="skill-track"><i style="width:58%"></i></div></article>
+        <article class="skill-card"><span class="skill-symbol">◫</span><h3>Operating systems</h3><p>Windows · Linux</p><div class="skill-track"><i style="width:60%"></i></div></article>
+        <article class="skill-card"><span class="skill-symbol">▣</span><h3>Productivity & support</h3><p>Microsoft Office · Customer support · OBS Studio</p><div class="skill-track"><i style="width:70%"></i></div></article>
+      </div>
+      <p class="skills-disclaimer">Progress bars are visual indicators, not formal proficiency ratings.</p>
+    </section>
 
-  <!-- 4. SKILLS -->
-  <section id="skills">
-    <h2>Skills</h2>
-    <ul>
-      <li>HTML & CSS</li>
-      <li>Python</li>
-      <li>PHP & Laravel</li>
-      <li>Git & GitHub</li>
-    </ul>
-  </section>
+    <section class="section projects-section" id="projects">
+      <div class="section-label">03 / SELECTED WORK</div>
+      <div class="projects-heading"><div class="section-heading"><p class="kicker">WHAT I'M BUILDING</p><h2>Projects & <span class="muted-heading">experiments.</span></h2></div><a class="text-link" href="https://github.com/truger101?tab=repositories" target="_blank" rel="noreferrer">Browse GitHub repositories ↗</a></div>
+      <p class="section-intro">A selection of application ideas and development practice areas. Project status is stated transparently; visit the repositories for the latest code.</p>
+      <div class="project-list">
+        <article class="project-card"><div class="project-index">01</div><div class="project-main"><div class="project-topline"><span class="project-type">WEB APPLICATION</span><span class="project-status in-progress"><i></i> IN DEVELOPMENT</span></div><h3>PropManage</h3><p>A property-management application concept focused on helping landlords organise properties, units, tenants, rent records, and utility information.</p><div class="chips"><span>Laravel</span><span>PHP</span><span>MySQL</span><span>Filament</span></div></div><div class="project-arrow">↗</div></article>
+        <article class="project-card"><div class="project-index">02</div><div class="project-main"><div class="project-topline"><span class="project-type">SAAS / RETAIL SYSTEM</span><span class="project-status planned"><i></i> CONCEPT / PLANNING</span></div><h3>TRUGER POS</h3><p>A point-of-sale platform concept for small businesses, exploring sales workflows, inventory, receipts, and reliable transaction records.</p><div class="chips"><span>Laravel API</span><span>Vue 3</span><span>TypeScript</span><span>MySQL</span></div></div><div class="project-arrow">↗</div></article>
+        <article class="project-card"><div class="project-index">03</div><div class="project-main"><div class="project-topline"><span class="project-type">PERSONAL FINANCE</span><span class="project-status practice"><i></i> PRACTICE PROJECT</span></div><h3>Finance Tracker</h3><p>A learning project exploring how a simple application can record income and expenses and help users review their personal finances.</p><div class="chips"><span>PHP</span><span>Laravel</span><span>MySQL</span></div></div><div class="project-arrow">↗</div></article>
+      </div>
+      <p class="project-footnote">Some entries are ongoing or planned concepts rather than completed public releases. I will add repository links, screenshots, and live demos as each project becomes ready to share.</p>
+    </section>
 
-  <!-- 5. PROJECTS -->
-  <section id="projects">
-    <h2>Projects</h2>
-    <div class="project-card">
-      <h3>Project Name</h3>
-      <p>Short description of what it does and what tools you used.</p>
-      <a href="#">View on GitHub</a>
-    </div>
-  </section>
+    <section class="section experience-section">
+      <div class="section-label">04 / EXPERIENCE</div>
+      <div class="section-heading"><p class="kicker">BEYOND THE CODE</p><h2>People skills matter <span class="muted-heading">too.</span></h2></div>
+      <div class="experience-card"><div class="experience-date">AUG 2024 — PRESENT</div><div><span class="experience-type">CUSTOMER SERVICE & TICKETING</span><h3>Tikiti.co.ke — Ticketing Agent</h3><p>Assist customers with ticket purchases, provide customer support, and use point-of-sale equipment to support event ticketing operations.</p><div class="chips"><span>Customer service</span><span>POS operations</span><span>Communication</span><span>Attention to detail</span></div></div></div>
+    </section>
 
-  <!-- 6. CONTACT -->
-  <section id="contact">
-    <h2>Contact Me</h2>
-    <p>Email: youremail@gmail.com</p>
-    <p>GitHub: github.com/yourhandle</p>
-  </section>
+    <section class="section contact-section" id="contact">
+      <div class="section-label">05 / CONTACT</div>
+      <div class="contact-panel"><div><p class="kicker">HAVE A PROJECT OR OPPORTUNITY?</p><h2>Let's build<br><span class="gradient-text">something useful.</span></h2><p class="contact-copy">I'm interested in learning, collaborating, and connecting with people working on meaningful technology.</p></div><div class="contact-links"><a href="https://github.com/truger101" target="_blank" rel="noreferrer"><span>GitHub</span><b>github.com/truger101 ↗</b></a><a href="https://github.com/truger101/Captain-Truger" target="_blank" rel="noreferrer"><span>Portfolio source</span><b>Captain-Truger repository ↗</b></a></div></div>
+    </section>
+  </main>
 
+  <footer class="site-footer"><a class="brand footer-brand" href="#home"><span class="brand-mark">CT</span><span>CAPTAIN<span class="accent">TRUGER</span></span></a><p>Designed & built with care by Trevor Ngugi.</p><span>© <span id="year"></span> CAPTAIN-TRUGER</span></footer>
+  <script src="script.js"></script>
 </body>
 </html>
